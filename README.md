@@ -58,8 +58,8 @@ The repository includes the following GaussianOcc3D configurations:
 # Getting Started
 **1. Create a conda virtual environment and activate it.**
 ```shell
-conda create -n OccMamba python=3.9 -y
-conda activate OccMamba
+conda create -n gaussianocc python=3.9 -y
+conda activate gaussianocc
 ```
 
 **2. Install PyTorch (tested on torch==1.13.1 & cuda=11.7/11.8).**
